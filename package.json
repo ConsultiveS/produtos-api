@@ -1,5 +1,25 @@
 {
   "name": "produtos_api",
+  "version": "1.0.0",
+  "description": "API fake de produtos para desenvolvimento de single shop e marketplace com Bun, Elysia e Scalar.",
+  "author": {
+    "name": "Consultive Team",
+    "url": "https://github.com/ConsultiveS"
+  },
+  "contributors": [
+    {
+      "name": "Consultive Team",
+      "url": "https://github.com/ConsultiveS"
+    },
+    {
+      "name": "Dansp",
+      "url": "https://github.com/dansp89"
+    }
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ConsultiveS/produtos-api.git"
+  },
   "module": "index.ts",
   "type": "module",
   "private": true,
